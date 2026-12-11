@@ -230,6 +230,53 @@ function App() {
           </a>
         </div>
         <span>FATTO CON CURIOSITÀ, IN ITALIA.</span>
+        <details className="privacy-notice" id="privacy">
+          <summary>Privacy e cookie</summary>
+          <p>
+            Informativa ai sensi degli artt. 13-14 del Regolamento (UE) 2016/679
+            (GDPR). Titolare del trattamento: {profile.name}, contattabile
+            tramite i profili{" "}
+            <a href={profile.github} target="_blank" rel="noreferrer">
+              GitHub
+            </a>{" "}
+            o{" "}
+            <a href={profile.linkedin} target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
+            .
+          </p>
+          <p>
+            Questo sito non utilizza cookie, strumenti di analisi o profilazione,
+            non contiene moduli di raccolta dati e non carica risorse (font,
+            script) da servizi di terze parti: per questo non è richiesto un
+            banner di consenso. Il sito è ospitato su GitHub Pages (GitHub, Inc.),
+            che può registrare dati tecnici di navigazione, come l'indirizzo IP,
+            per finalità di sicurezza e funzionamento (base giuridica: legittimo
+            interesse, art. 6.1.f GDPR), secondo la{" "}
+            <a
+              href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
+              target="_blank"
+              rel="noreferrer"
+            >
+              informativa privacy di GitHub
+            </a>
+            . I link a GitHub e LinkedIn portano a siti esterni con proprie
+            informative.
+          </p>
+          <p>
+            Puoi esercitare i diritti di accesso, rettifica, cancellazione,
+            limitazione, opposizione e portabilità (artt. 15-21 GDPR) e proporre
+            reclamo al{" "}
+            <a
+              href="https://www.garanteprivacy.it"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Garante per la protezione dei dati personali
+            </a>
+            .
+          </p>
+        </details>
         <small className="ai-disclosure">
           Sviluppato con il supporto parziale di strumenti di IA.
         </small>
