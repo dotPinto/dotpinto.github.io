@@ -53,6 +53,32 @@ function App() {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const sections = document.querySelectorAll("main > section:not(.hero)");
+    const root = document.documentElement;
+    root.classList.add("js-reveal");
+    sections.forEach((section) => section.classList.add("reveal"));
+
+    const observer = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((entry) =>
+          entry.target.classList.toggle("is-visible", entry.isIntersecting),
+        ),
+      { threshold: 0.2 },
+    );
+    sections.forEach((section) => observer.observe(section));
+
+    return () => {
+      observer.disconnect();
+      root.classList.remove("js-reveal");
+      sections.forEach((section) =>
+        section.classList.remove("reveal", "is-visible"),
+      );
+    };
+  }, []);
+
   return (
     <>
       <header className="site-header">
